@@ -78,3 +78,7 @@ Institutional Trading Concepts - Order blocks, liquidity analysis, smart money d
 ✅ Real-Time Alerts - Console, email, file logging, JSON export
 ✅ Complete Backtesting - Performance metrics, drawdown analysis, Sharpe ratio
 ✅ Risk Management - Stop loss, take profit, position sizing, risk tracking
+
+
+
+TRADE WITH MARKING ASIAN AND LONDON HIGHS AND LOWS AND TRADING IN NY SESSION 
